@@ -1,0 +1,17 @@
+<?php
+    // admin/footer.php
+    if (isset($_SESSION['user_logged_in'])): 
+?>
+</main> 
+</div>
+</div>
+</div>
+<?php
+    endif;
+?>
+<script src="../scripts/jquery-3.7.1.min.js"></script>
+<script scr="../scripts/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+            
